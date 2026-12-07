@@ -105,7 +105,7 @@ export default function HomePage() {
                 transform spaces into experiences.
               </p>
               <p>
-                With three flagship showrooms — Beadon Road, DHA, and College Road — we bring world-class lighting
+                With three flagship showrooms - Beadon Road, DHA, and College Road - we bring world-class lighting
                 designs to your doorstep.
               </p>
               <ul className="about-highlights">
@@ -127,7 +127,7 @@ export default function HomePage() {
                   <i className="fa-solid fa-quote-left" />
                 </span>
                 <p>
-                  Every fixture is chosen to feel timeless — warm in the evening, elegant by day, and perfectly balanced
+                  Every fixture is chosen to feel timeless - warm in the evening, elegant by day, and perfectly balanced
                   for your space.
                 </p>
               </div>
@@ -197,7 +197,7 @@ export default function HomePage() {
                 shaped by <em>light</em>
               </h2>
               <p className="video-lead">
-                Soft chandeliers, warm floor lamps, and layered wall glow — styled together the way a real home should
+                Soft chandeliers, warm floor lamps, and layered wall glow - styled together the way a real home should
                 feel. Walk through our showroom and see every fixture come alive in a complete living setting.
               </p>
               <ul className="video-points">
@@ -226,7 +226,7 @@ export default function HomePage() {
               Lahore <em>Showrooms</em>
             </h2>
             <p className="section-lead">
-              Fixtures are switched on in the showroom — you see real brightness, not catalogue photos. Bring room sizes
+              Fixtures are switched on in the showroom - you see real brightness, not catalogue photos. Bring room sizes
               if you have them.
             </p>
           </div>
@@ -254,7 +254,7 @@ export default function HomePage() {
               </ul>
               <p className="showroom-feature__hours">
                 <i className="fa-regular fa-clock" aria-hidden="true" />
-                Mon – Sat, 9:00 AM – 8:00 PM · Sunday closed
+                Mon - Sat, 9:00 AM - 8:00 PM · Sunday closed
               </p>
             </div>
             <div className="showroom-feature__media">
@@ -346,7 +346,7 @@ export default function HomePage() {
                   </span>
                   <div>
                     <strong>Hours</strong>
-                    <span className="contact-card__value">Mon – Sat: 9:00 AM – 8:00 PM</span>
+                    <span className="contact-card__value">Mon - Sat: 9:00 AM - 8:00 PM</span>
                   </div>
                 </div>
               </div>

@@ -77,13 +77,13 @@ export default function Faq({ embedded = false }) {
                 Common <em>questions</em>
               </h2>
               <p>
-                Size, delivery, installation, and showroom visits — answered clearly. Prefer talking to someone? Call
+                Size, delivery, installation, and showroom visits - answered clearly. Prefer talking to someone? Call
                 or visit any Lahore branch.
               </p>
               <ul className="faq-visual__facts">
                 <li>
                   <span className="list-check" aria-hidden="true" />
-                  Three showrooms open Mon–Sat
+                  Three showrooms open Mon-Sat
                 </li>
                 <li>
                   <span className="list-check" aria-hidden="true" />

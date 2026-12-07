@@ -6,7 +6,7 @@ import InterestSelect from '@/components/InterestSelect';
 
 export default function ContactPage() {
   useEffect(() => {
-    document.title = 'Contact — Aashiyana Lights';
+    document.title = 'Contact - Aashiyana Lights';
   }, []);
 
   return (
@@ -25,7 +25,7 @@ export default function ContactPage() {
           <h1>
             Let&apos;s light up your <em>space</em>
           </h1>
-          <p>Visit a showroom or send a short enquiry — we typically reply within one business day.</p>
+          <p>Visit a showroom or send a short enquiry - we typically reply within one business day.</p>
         </div>
       </section>
 
@@ -38,7 +38,7 @@ export default function ContactPage() {
                 <img src="/assets/images/about-showroom.jpg" alt="Aashiyana Lights showroom" loading="lazy" />
               </div>
               <p className="contact-lead">
-                Call Beadon Road, walk into DHA, or message us with room photos — whatever is easiest for you.
+                Call Beadon Road, walk into DHA, or message us with room photos - whatever is easiest for you.
               </p>
               <div className="contact-details">
                 <a href="tel:+924237356088" className="contact-card">
@@ -65,7 +65,7 @@ export default function ContactPage() {
                   </span>
                   <div>
                     <strong>Hours</strong>
-                    <span className="contact-card__value">Mon – Sat: 9:00 AM – 8:00 PM</span>
+                    <span className="contact-card__value">Mon - Sat: 9:00 AM - 8:00 PM</span>
                   </div>
                 </div>
               </div>

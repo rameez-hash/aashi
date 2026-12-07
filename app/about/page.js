@@ -2,9 +2,9 @@ import Link from 'next/link';
 import PageHero from '@/components/PageHero';
 
 export const metadata = {
-  title: 'About Us — Aashiyana Lights',
+  title: 'About Us - Aashiyana Lights',
   description:
-    'Since 1995, Aashiyana Lights has curated luxury lighting for homes and projects across Lahore — Beadon Road, DHA, and College Road.',
+    'Since 1995, Aashiyana Lights has curated luxury lighting for homes and projects across Lahore - Beadon Road, DHA, and College Road.',
 };
 
 export default function AboutPage() {
@@ -15,7 +15,7 @@ export default function AboutPage() {
         label="Our Story"
         title="Crafting light since"
         titleEm="1995"
-        text="A trusted Lahore name for chandeliers, pendants, and complete interior lighting — chosen for quality, finish, and how it feels in a real room."
+        text="A trusted Lahore name for chandeliers, pendants, and complete interior lighting - chosen for quality, finish, and how it feels in a real room."
       />
 
       <section className="section page-split">
@@ -31,7 +31,7 @@ export default function AboutPage() {
               </h2>
               <p>
                 Aashiyana Lights began with a simple idea: people should see fixtures switched on before they buy.
-                Today our three Lahore showrooms still follow that rule — crystal, brass, glass, and LED lines displayed
+                Today our three Lahore showrooms still follow that rule - crystal, brass, glass, and LED lines displayed
                 in room-style settings.
               </p>
               <p>
@@ -66,11 +66,11 @@ export default function AboutPage() {
             <div className="page-split__copy">
               <span className="section-label">How We Work</span>
               <h2 className="section-title">
-                Visit first — then <em>decide</em>
+                Visit first - then <em>decide</em>
               </h2>
               <p>
                 Bring room photos or rough measurements. Our floor team will shortlist pieces from the collection that
-                fit your ceiling height and style — without pressure to buy on the same day.
+                fit your ceiling height and style - without pressure to buy on the same day.
               </p>
               <div className="hero-cta">
                 <Link href="/showrooms" className="btn btn-primary">

@@ -5,9 +5,9 @@ import SiteEffects from '@/components/SiteEffects';
 import './globals.css';
 
 export const metadata = {
-  title: 'Aashiyana Lights — Luxury Lighting & Accessories',
+  title: 'Aashiyana Lights - Luxury Lighting & Accessories',
   description:
-    'Aashiyana Lights — luxury chandeliers, designer pendants, wall sconces, LED solutions, and bespoke interior lighting since 1995.',
+    'Aashiyana Lights - luxury chandeliers, designer pendants, wall sconces, LED solutions, and bespoke interior lighting since 1995.',
   icons: { icon: '/assets/images/logo.png' },
 };
 

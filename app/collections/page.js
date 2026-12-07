@@ -3,7 +3,7 @@ import PageHero from '@/components/PageHero';
 import { collections } from '@/lib/collections';
 
 export const metadata = {
-  title: 'Collections — Aashiyana Lights',
+  title: 'Collections - Aashiyana Lights',
   description:
     'Browse Aashiyana Lights collections: chandeliers, pendants, lamps, outdoor lighting, wall sconces, and commercial LED.',
 };
@@ -16,7 +16,7 @@ export default function CollectionsIndexPage() {
         label="Product Range"
         title="Our"
         titleEm="Collections"
-        text="Six curated lighting lines for homes, gardens, and commercial spaces — see them lit in our Lahore showrooms."
+        text="Six curated lighting lines for homes, gardens, and commercial spaces - see them lit in our Lahore showrooms."
         backHref="/"
         backLabel="Home"
       />

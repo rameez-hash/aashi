@@ -3,9 +3,9 @@ import PageHero from '@/components/PageHero';
 import { showrooms } from '@/lib/showrooms';
 
 export const metadata = {
-  title: 'Showrooms — Aashiyana Lights',
+  title: 'Showrooms - Aashiyana Lights',
   description:
-    'Visit Aashiyana Lights in Lahore: Beadon Road, DHA Lahore Cantt, and College Road. Open Monday to Saturday, 9 AM – 8 PM.',
+    'Visit Aashiyana Lights in Lahore: Beadon Road, DHA Lahore Cantt, and College Road. Open Monday to Saturday, 9 AM - 8 PM.',
 };
 
 export default function ShowroomsPage() {
@@ -16,14 +16,14 @@ export default function ShowroomsPage() {
         label="Visit Us"
         title="Lahore"
         titleEm="Showrooms"
-        text="See chandeliers, pendants, and outdoor lighting switched on — then pick finish and size with our team on the floor."
+        text="See chandeliers, pendants, and outdoor lighting switched on - then pick finish and size with our team on the floor."
       />
 
       <section className="section">
         <div className="container">
           <p className="section-lead page-hours">
             <i className="fa-regular fa-clock" aria-hidden="true" />
-            Open Monday to Saturday, 9:00 AM – 8:00 PM · Closed Sunday
+            Open Monday to Saturday, 9:00 AM - 8:00 PM · Closed Sunday
           </p>
 
           <div className="page-showroom-list">
@@ -72,7 +72,7 @@ export default function ShowroomsPage() {
               <h2>
                 Prefer to talk <em>first</em>?
               </h2>
-              <p>Share your room size or project type — we will guide you before you visit a branch.</p>
+              <p>Share your room size or project type - we will guide you before you visit a branch.</p>
               <div className="col-cta__actions">
                 <Link href="/contact" className="btn btn-primary">
                   Contact form

@@ -9,9 +9,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const item = getCollection(slug);
-  if (!item) return { title: 'Collection — Aashiyana Lights' };
+  if (!item) return { title: 'Collection - Aashiyana Lights' };
   return {
-    title: `${item.title} — Aashiyana Lights`,
+    title: `${item.title} - Aashiyana Lights`,
     description: item.intro,
   };
 }
@@ -82,7 +82,7 @@ export default async function CollectionPage({ params }) {
               How We Use <em>{item.title}</em>
             </h2>
             <p className="section-lead">
-              Real applications, materials, and layout advice from our showroom team — illustrated with fixtures you can
+              Real applications, materials, and layout advice from our showroom team - illustrated with fixtures you can
               see in person across Lahore.
             </p>
           </div>
@@ -139,7 +139,7 @@ export default async function CollectionPage({ params }) {
                 Need help choosing <em>{item.title.toLowerCase()}</em>?
               </h2>
               <p>
-                Tell us your room size, ceiling height, and the look you want — we&apos;ll narrow options from this
+                Tell us your room size, ceiling height, and the look you want - we&apos;ll narrow options from this
                 collection and show matching pieces lit on the floor.
               </p>
               <ul className="col-cta__list">

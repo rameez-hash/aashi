@@ -3,7 +3,7 @@ import Faq from '@/components/Faq';
 import PageHero from '@/components/PageHero';
 
 export const metadata = {
-  title: 'FAQ — Aashiyana Lights',
+  title: 'FAQ - Aashiyana Lights',
   description:
     'Answers about consultations, delivery, installation, warranty, and visiting Aashiyana Lights showrooms in Lahore.',
 };
@@ -16,7 +16,7 @@ export default function FaqPage() {
         label="Help Centre"
         title="Questions"
         titleEm="answered"
-        text="Clear answers before you visit — size, delivery, installation, and showroom timings."
+        text="Clear answers before you visit - size, delivery, installation, and showroom timings."
       />
       <Faq embedded />
       <section className="section" style={{ paddingTop: 0 }}>
