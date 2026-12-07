@@ -6,8 +6,9 @@ export function generateStaticParams() {
   return collections.map((c) => ({ slug: c.slug }));
 }
 
-export function generateMetadata({ params }) {
-  const item = getCollection(params.slug);
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+  const item = getCollection(slug);
   if (!item) return { title: 'Collection — Aashiyana Lights' };
   return {
     title: `${item.title} — Aashiyana Lights`,
@@ -15,8 +16,9 @@ export function generateMetadata({ params }) {
   };
 }
 
-export default function CollectionPage({ params }) {
-  const item = getCollection(params.slug);
+export default async function CollectionPage({ params }) {
+  const { slug } = await params;
+  const item = getCollection(slug);
   if (!item) notFound();
 
   return (
