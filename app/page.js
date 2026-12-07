@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Faq from '@/components/Faq';
 import InterestSelect from '@/components/InterestSelect';
 import { collections } from '@/lib/collections';
-import { showrooms } from '@/lib/showrooms';
+import { showroomFeature, showrooms } from '@/lib/showrooms';
 
 const marqueeItems = [
   'Chandeliers',
@@ -221,10 +221,42 @@ export default function HomePage() {
               Lahore <em>Showrooms</em>
             </h2>
             <p className="section-lead">
-              Come with room measurements or photos on your phone — our staff will help you pick size, finish, and
-              brightness on the spot.
+              Fixtures are switched on in the showroom — you see real brightness, not catalogue photos. Bring room sizes
+              if you have them.
             </p>
           </div>
+
+          <div className="showroom-feature" data-animate="fade-up">
+            <div className="showroom-feature__copy">
+              <h3>See lighting the way it will look at home</h3>
+              <p>
+                Chandeliers, pendants, wall lights, and outdoor lines are set up in room-style displays. Staff on the floor
+                can talk through wiring, drops, and finishes without an appointment.
+              </p>
+              <ul className="showroom-feature__list">
+                <li>
+                  <i className="fa-solid fa-lightbulb" aria-hidden="true" />
+                  <span>Working displays in every branch</span>
+                </li>
+                <li>
+                  <i className="fa-solid fa-ruler-combined" aria-hidden="true" />
+                  <span>Help with size and ceiling height</span>
+                </li>
+                <li>
+                  <i className="fa-solid fa-truck" aria-hidden="true" />
+                  <span>Delivery arranged from the counter</span>
+                </li>
+              </ul>
+              <p className="showroom-feature__hours">
+                <i className="fa-regular fa-clock" aria-hidden="true" />
+                Mon – Sat, 9:00 AM – 8:00 PM · Sunday closed
+              </p>
+            </div>
+            <div className="showroom-feature__media">
+              <img src={showroomFeature.image} alt={showroomFeature.alt} loading="lazy" />
+            </div>
+          </div>
+
           <div className="showroom-grid">
             {showrooms.map((loc, i) => (
               <article
@@ -234,15 +266,23 @@ export default function HomePage() {
                 data-delay={String(i * 120)}
               >
                 <div className="showroom-location__media">
-                  <img src={loc.image} alt={`${loc.name} showroom`} loading="lazy" />
+                  <img src={loc.image} alt={loc.imageAlt} loading="lazy" />
+                  <span className="showroom-location__tag">{loc.tagline}</span>
                 </div>
                 <div className="showroom-location__body">
-                  <p className="showroom-location__area">{loc.area}</p>
                   <h3>{loc.name}</h3>
-                  <p className="showroom-location__address">{loc.address}</p>
-                  <ul className="showroom-location__phones">
+                  <ul className="showroom-location__meta">
+                    <li>
+                      <span className="showroom-location__icon" aria-hidden="true">
+                        <i className="fa-solid fa-location-dot" />
+                      </span>
+                      <span>{loc.address}</span>
+                    </li>
                     {loc.phones.map((phone) => (
                       <li key={phone.label}>
+                        <span className="showroom-location__icon" aria-hidden="true">
+                          <i className="fa-solid fa-phone" />
+                        </span>
                         <a href={phone.href}>{phone.label}</a>
                       </li>
                     ))}
@@ -251,19 +291,15 @@ export default function HomePage() {
                     href={loc.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="showroom-location__map"
+                    className="btn btn-outline btn-sm showroom-location__directions"
                   >
-                    Open in Google Maps
-                    <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true" />
+                    <i className="fa-solid fa-map-location-dot" aria-hidden="true" />
+                    Directions
                   </a>
                 </div>
               </article>
             ))}
           </div>
-          <p className="showroom-shared-hours" data-animate="fade-up">
-            <i className="fa-regular fa-clock" aria-hidden="true" />
-            Open Monday to Saturday, 9:00 AM – 8:00 PM. Closed on Sunday.
-          </p>
         </div>
       </section>
 
