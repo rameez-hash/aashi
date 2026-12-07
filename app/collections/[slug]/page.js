@@ -95,7 +95,6 @@ export default async function CollectionPage({ params }) {
                   <img src={block.image} alt={block.title} loading="lazy" />
                 </div>
                 <div className="col-spotlight__content">
-                  <span className="col-spotlight__label">{block.label}</span>
                   <h3>{block.title}</h3>
                   <p>{block.text}</p>
                   <ul className="col-spotlight__list">

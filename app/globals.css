@@ -1974,15 +1974,6 @@ a.contact-card:hover .contact-card__value {
 .col-spotlight:hover .col-spotlight__media img {
   transform: scale(1.04);
 }
-.col-spotlight__label {
-  display: inline-block;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--clr-gold);
-  margin-bottom: 12px;
-}
 .col-spotlight__content h3 {
   font-family: var(--ff-heading);
   font-size: clamp(1.6rem, 2.5vw, 2rem);
