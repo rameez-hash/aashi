@@ -74,15 +74,15 @@ ul { list-style: none; }
   -webkit-font-smoothing: antialiased;
 }
 
-/* Global Font Awesome icon system */
+/* Global Font Awesome icon system — check for lists; md for feature cards */
 .ui-icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
   border-radius: 50%;
-  background: rgba(196, 16, 16, 0.14);
-  border: 1px solid rgba(196, 16, 16, 0.32);
+  background: rgba(196, 16, 16, 0.12);
+  border: 1px solid rgba(196, 16, 16, 0.3);
   color: var(--clr-gold);
   line-height: 1;
 }
@@ -92,23 +92,20 @@ ul { list-style: none; }
   color: inherit;
 }
 .ui-icon--xs {
-  width: 26px;
-  height: 26px;
-  font-size: 0.7rem;
+  width: 22px;
+  height: 22px;
+  font-size: 0.62rem;
 }
 .ui-icon--sm {
-  width: 34px;
-  height: 34px;
-  font-size: 0.88rem;
+  width: 32px;
+  height: 32px;
+  font-size: 0.8rem;
 }
 .ui-icon--md {
-  width: 64px;
-  height: 64px;
-  font-size: 1.45rem;
-  background: rgba(196, 16, 16, 0.16);
-  border-color: rgba(196, 16, 16, 0.4);
-  color: #e83030;
-  box-shadow: inset 0 0 0 4px rgba(16, 8, 8, 0.35);
+  width: 44px;
+  height: 44px;
+  font-size: 0.95rem;
+  color: var(--clr-gold);
 }
 
 .container {
@@ -1173,9 +1170,8 @@ ul { list-style: none; }
   font-size: 0.95rem;
   color: var(--clr-cream);
 }
-.faq-visual__facts i {
-  color: var(--clr-gold);
-  font-size: 0.78rem;
+.faq-visual__facts .ui-icon {
+  margin-top: 1px;
 }
 .faq-visual__call {
   display: inline-flex;

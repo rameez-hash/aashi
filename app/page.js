@@ -246,20 +246,20 @@ export default function HomePage() {
               </p>
               <ul className="showroom-feature__list">
                 <li>
-                  <span className="ui-icon ui-icon--sm" aria-hidden="true">
-                    <i className="fa-solid fa-lightbulb" />
+                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
+                    <i className="fa-solid fa-check" />
                   </span>
                   <span>Working displays in every branch</span>
                 </li>
                 <li>
-                  <span className="ui-icon ui-icon--sm" aria-hidden="true">
-                    <i className="fa-solid fa-ruler-combined" />
+                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
+                    <i className="fa-solid fa-check" />
                   </span>
                   <span>Help with size and ceiling height</span>
                 </li>
                 <li>
-                  <span className="ui-icon ui-icon--sm" aria-hidden="true">
-                    <i className="fa-solid fa-truck" />
+                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
+                    <i className="fa-solid fa-check" />
                   </span>
                   <span>Delivery arranged from the counter</span>
                 </li>
