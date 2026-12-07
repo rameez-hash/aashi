@@ -284,34 +284,30 @@ export default function HomePage() {
               >
                 <div className="showroom-location__media">
                   <img src={loc.image} alt={loc.imageAlt} loading="lazy" />
-                  <span className="showroom-location__tag">{loc.tagline}</span>
                 </div>
                 <div className="showroom-location__body">
+                  <p className="showroom-location__tagline">{loc.tagline}</p>
                   <h3>{loc.name}</h3>
-                  <ul className="showroom-location__meta">
-                    <li>
-                      <span className="ui-icon ui-icon--sm" aria-hidden="true">
-                        <i className="fa-solid fa-location-dot" />
-                      </span>
-                      <span>{loc.address}</span>
-                    </li>
-                    {loc.phones.map((phone) => (
-                      <li key={phone.label}>
-                        <span className="ui-icon ui-icon--sm" aria-hidden="true">
-                          <i className="fa-solid fa-phone" />
+                  <p className="showroom-location__address">{loc.address}</p>
+                  <div className="showroom-location__phones">
+                    <span className="showroom-location__phones-label">Call</span>
+                    <div className="showroom-location__phone-list">
+                      {loc.phones.map((phone, idx) => (
+                        <span key={phone.label}>
+                          {idx > 0 ? <span className="showroom-location__sep">·</span> : null}
+                          <a href={phone.href}>{phone.label}</a>
                         </span>
-                        <a href={phone.href}>{phone.label}</a>
-                      </li>
-                    ))}
-                  </ul>
+                      ))}
+                    </div>
+                  </div>
                   <a
                     href={loc.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn btn-outline btn-sm showroom-location__directions"
+                    className="showroom-location__map"
                   >
-                    <i className="fa-solid fa-map-location-dot" aria-hidden="true" />
-                    Directions
+                    Get directions
+                    <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                   </a>
                 </div>
               </article>
