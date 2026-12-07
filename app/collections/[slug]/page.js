@@ -131,19 +131,54 @@ export default async function CollectionPage({ params }) {
             ))}
           </div>
 
-          <div className="col-cta">
-            <span className="section-label section-label--center">Next Step</span>
-            <h2>Looking for the right piece?</h2>
-            <p>Our designers can help you choose finish, size, and placement for your home or project.</p>
-            <div className="hero-cta">
-              <Link href="/#contact" className="btn btn-primary">
-                Send Inquiry
-              </Link>
-              <a href="tel:+924237356088" className="btn btn-outline">
-                <i className="fa-solid fa-phone" aria-hidden="true" /> 042-37356088
-              </a>
+          <article className="col-cta">
+            <div className="col-cta__media">
+              <img src={item.cardImage} alt={`${item.title} at Aashiyana Lights`} loading="lazy" />
             </div>
-          </div>
+            <div className="col-cta__body">
+              <h2>
+                Need help choosing <em>{item.title.toLowerCase()}</em>?
+              </h2>
+              <p>
+                Tell us your room size, ceiling height, and the look you want — we&apos;ll narrow options from this
+                collection and show matching pieces lit on the floor.
+              </p>
+              <ul className="col-cta__list">
+                <li>
+                  <span className="col-spotlight__check" aria-hidden="true">
+                    <i className="fa-solid fa-check" />
+                  </span>
+                  <span>Compare finishes at Beadon Road, DHA, or College Road</span>
+                </li>
+                <li>
+                  <span className="col-spotlight__check" aria-hidden="true">
+                    <i className="fa-solid fa-check" />
+                  </span>
+                  <span>Guidance on size, wiring, and dimming</span>
+                </li>
+                <li>
+                  <span className="col-spotlight__check" aria-hidden="true">
+                    <i className="fa-solid fa-check" />
+                  </span>
+                  <span>Delivery arranged from the showroom counter</span>
+                </li>
+              </ul>
+              <div className="col-cta__actions">
+                <Link href="/#contact" className="btn btn-primary">
+                  Send inquiry
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                </Link>
+                <a href="tel:+924237356088" className="btn btn-outline">
+                  <i className="fa-solid fa-phone" aria-hidden="true" />
+                  042-37356088
+                </a>
+              </div>
+              <Link href="/#showroom" className="col-cta__showroom">
+                <i className="fa-solid fa-map-location-dot" aria-hidden="true" />
+                View showroom addresses
+              </Link>
+            </div>
+          </article>
         </div>
       </section>
     </main>
