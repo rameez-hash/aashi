@@ -29,7 +29,7 @@ export default async function CollectionPage({ params }) {
         </div>
         <div className="col-hero__shade" />
         <div className="container col-hero__content">
-          <Link href="/#categories" className="col-back">
+          <Link href="/collections" className="col-back">
             <i className="fa-solid fa-arrow-left" aria-hidden="true" />
             All Collections
           </Link>
@@ -43,10 +43,10 @@ export default async function CollectionPage({ params }) {
           <h1>{item.title}</h1>
           <p>{item.intro}</p>
           <div className="hero-cta">
-            <Link href="/#contact" className="btn btn-primary">
+            <Link href="/contact" className="btn btn-primary">
               Enquire Now
             </Link>
-            <Link href="/#showroom" className="btn btn-outline">
+            <Link href="/showrooms" className="btn btn-outline">
               Visit Showroom
             </Link>
           </div>
@@ -157,7 +157,7 @@ export default async function CollectionPage({ params }) {
                 </li>
               </ul>
               <div className="col-cta__actions">
-                <Link href="/#contact" className="btn btn-primary">
+                <Link href="/contact" className="btn btn-primary">
                   Send inquiry
                   <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </Link>
@@ -166,7 +166,7 @@ export default async function CollectionPage({ params }) {
                   042-37356088
                 </a>
               </div>
-              <Link href="/#showroom" className="col-cta__showroom">
+              <Link href="/showrooms" className="col-cta__showroom">
                 <i className="fa-regular fa-map" aria-hidden="true" />
                 View showroom addresses
               </Link>

@@ -24,22 +24,22 @@ export default function Footer() {
             <h4>Quick Links</h4>
             <ul>
               <li>
-                <Link href="/#home">Home</Link>
+                <Link href="/">Home</Link>
               </li>
               <li>
-                <Link href="/#about">About Us</Link>
+                <Link href="/about">About Us</Link>
               </li>
               <li>
-                <Link href="/#categories">Collections</Link>
+                <Link href="/collections">Collections</Link>
               </li>
               <li>
-                <Link href="/#showroom">Showrooms</Link>
+                <Link href="/showrooms">Showrooms</Link>
               </li>
               <li>
-                <Link href="/#faq">FAQ</Link>
+                <Link href="/faq">FAQ</Link>
               </li>
               <li>
-                <Link href="/#contact">Contact</Link>
+                <Link href="/contact">Contact</Link>
               </li>
             </ul>
           </div>

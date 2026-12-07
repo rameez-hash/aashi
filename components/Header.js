@@ -37,12 +37,12 @@ export default function Header({ solid = false }) {
 
         <ul className="nav-links" id="navLinks">
           <li>
-            <Link href="/#home" className="nav-link">
+            <Link href="/" className="nav-link">
               Home
             </Link>
           </li>
           <li>
-            <Link href="/#about" className="nav-link">
+            <Link href="/about" className="nav-link">
               About
             </Link>
           </li>
@@ -51,7 +51,7 @@ export default function Header({ solid = false }) {
             className={`nav-item has-dropdown${menuLocked ? ' is-closed' : ''}`}
             onMouseLeave={() => setMenuLocked(false)}
           >
-            <Link href="/#categories" className="nav-link">
+            <Link href="/collections" className="nav-link">
               Product <i className="fa-solid fa-chevron-down nav-caret" />
             </Link>
             <ul className="dropdown-menu">
@@ -69,17 +69,17 @@ export default function Header({ solid = false }) {
             </ul>
           </li>
           <li>
-            <Link href="/#showroom" className="nav-link">
+            <Link href="/showrooms" className="nav-link">
               Showroom
             </Link>
           </li>
           <li>
-            <Link href="/#faq" className="nav-link">
+            <Link href="/faq" className="nav-link">
               FAQ
             </Link>
           </li>
           <li>
-            <Link href="/#contact" className="nav-link">
+            <Link href="/contact" className="nav-link">
               Contact
             </Link>
           </li>

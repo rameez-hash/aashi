@@ -5,9 +5,59 @@ import { faqItems } from '@/lib/faq';
 
 const faqs = faqItems.slice(0, 7);
 
-export default function Faq() {
+export default function Faq({ embedded = false }) {
   const baseId = useId();
   const [openIndex, setOpenIndex] = useState(0);
+
+  const accordion = (
+    <div className={`faq-accordion${embedded ? ' faq-accordion--page' : ''}`}>
+      {faqs.map((item, index) => {
+        const isOpen = openIndex === index;
+        const panelId = `${baseId}-panel-${index}`;
+        const buttonId = `${baseId}-btn-${index}`;
+
+        return (
+          <article className={`faq-row${isOpen ? ' is-open' : ''}`} key={item.q}>
+            <h3>
+              <button
+                type="button"
+                id={buttonId}
+                className="faq-row__btn"
+                aria-expanded={isOpen}
+                aria-controls={panelId}
+                onClick={() => setOpenIndex(isOpen ? -1 : index)}
+              >
+                <span className="faq-row__num">{String(index + 1).padStart(2, '0')}</span>
+                <span className="faq-row__q">{item.q}</span>
+                <i className="fa-solid fa-plus" aria-hidden="true" />
+              </button>
+            </h3>
+            <div
+              id={panelId}
+              className="faq-row__a"
+              role="region"
+              aria-labelledby={buttonId}
+              hidden={!isOpen}
+            >
+              <p>{item.a}</p>
+            </div>
+          </article>
+        );
+      })}
+      <a href="/contact" className="faq-more">
+        Still stuck? Send a message
+        <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+      </a>
+    </div>
+  );
+
+  if (embedded) {
+    return (
+      <section className="section faq-section faq-section--embedded">
+        <div className="container">{accordion}</div>
+      </section>
+    );
+  }
 
   return (
     <section id="faq" className="section faq-section">
@@ -50,46 +100,7 @@ export default function Faq() {
               </a>
             </div>
           </aside>
-
-          <div className="faq-accordion">
-            {faqs.map((item, index) => {
-              const isOpen = openIndex === index;
-              const panelId = `${baseId}-panel-${index}`;
-              const buttonId = `${baseId}-btn-${index}`;
-
-              return (
-                <article className={`faq-row${isOpen ? ' is-open' : ''}`} key={item.q}>
-                  <h3>
-                    <button
-                      type="button"
-                      id={buttonId}
-                      className="faq-row__btn"
-                      aria-expanded={isOpen}
-                      aria-controls={panelId}
-                      onClick={() => setOpenIndex(isOpen ? -1 : index)}
-                    >
-                      <span className="faq-row__num">{String(index + 1).padStart(2, '0')}</span>
-                      <span className="faq-row__q">{item.q}</span>
-                      <i className="fa-solid fa-plus" aria-hidden="true" />
-                    </button>
-                  </h3>
-                  <div
-                    id={panelId}
-                    className="faq-row__a"
-                    role="region"
-                    aria-labelledby={buttonId}
-                    hidden={!isOpen}
-                  >
-                    <p>{item.a}</p>
-                  </div>
-                </article>
-              );
-            })}
-            <a href="#contact" className="faq-more">
-              Still stuck? Send a message
-              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
-            </a>
-          </div>
+          {accordion}
         </div>
       </div>
     </section>

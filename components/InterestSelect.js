@@ -23,7 +23,7 @@ export default function InterestSelect() {
   const placeholder = 'What are you looking for?';
 
   useEffect(() => {
-    const form = document.getElementById('contactForm');
+    const form = rootRef.current?.closest('form') || document.getElementById('contactForm');
     const onReset = () => {
       setValue('');
       setOpen(false);
