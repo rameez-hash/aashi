@@ -32,21 +32,15 @@ export default function Faq() {
               </p>
               <ul className="faq-visual__facts">
                 <li>
-                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
-                    <i className="fa-solid fa-check" />
-                  </span>
+                  <span className="list-check" aria-hidden="true" />
                   Three showrooms open Mon–Sat
                 </li>
                 <li>
-                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
-                    <i className="fa-solid fa-check" />
-                  </span>
+                  <span className="list-check" aria-hidden="true" />
                   Free in-store lighting advice
                 </li>
                 <li>
-                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
-                    <i className="fa-solid fa-check" />
-                  </span>
+                  <span className="list-check" aria-hidden="true" />
                   Delivery arranged from the counter
                 </li>
               </ul>

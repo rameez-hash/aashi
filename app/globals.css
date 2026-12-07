@@ -61,7 +61,7 @@ img { max-width: 100%; height: auto; display: block; }
 a { text-decoration: none; color: inherit; transition: color var(--transition-fast); }
 ul { list-style: none; }
 
-/* Font Awesome — stable sizing before webfont paints */
+/* Font Awesome — stable sizing; prefer regular (lighter) look */
 .fa-solid,
 .fa-regular,
 .fa-brands,
@@ -70,19 +70,60 @@ ul { list-style: none; }
   display: var(--fa-display, inline-block);
   font-style: normal;
   line-height: 1;
-  text-rendering: auto;
+  text-rendering: geometricPrecision;
   -webkit-font-smoothing: antialiased;
 }
+.fa-solid {
+  /* Soften heavy solid glyphs */
+  opacity: 0.88;
+  transform: scale(0.92);
+  transform-origin: center;
+}
 
-/* Global Font Awesome icon system — check for lists; md for feature cards */
+/* Thin outline check (lists / feature cards) — not bold FA solid */
+.list-check {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid rgba(196, 16, 16, 0.75);
+  border-radius: 50%;
+  background: transparent;
+}
+.list-check::after {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 2px;
+  width: 3.5px;
+  height: 7px;
+  border: solid var(--clr-gold);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.list-check--md {
+  width: 28px;
+  height: 28px;
+  border-width: 1.5px;
+}
+.list-check--md::after {
+  left: 9px;
+  top: 5px;
+  width: 5px;
+  height: 11px;
+  border-width: 0 1.5px 1.5px 0;
+}
+
+/* Light icon chips (phone / email — use with fa-regular) */
 .ui-icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
   border-radius: 50%;
-  background: rgba(196, 16, 16, 0.12);
-  border: 1px solid rgba(196, 16, 16, 0.3);
+  background: transparent;
+  border: 1px solid rgba(196, 16, 16, 0.35);
   color: var(--clr-gold);
   line-height: 1;
 }
@@ -90,22 +131,23 @@ ul { list-style: none; }
   display: block;
   line-height: 1;
   color: inherit;
+  opacity: 1;
+  transform: none;
 }
 .ui-icon--xs {
   width: 22px;
   height: 22px;
-  font-size: 0.62rem;
+  font-size: 0.7rem;
 }
 .ui-icon--sm {
-  width: 32px;
-  height: 32px;
-  font-size: 0.8rem;
+  width: 30px;
+  height: 30px;
+  font-size: 0.78rem;
 }
 .ui-icon--md {
-  width: 44px;
-  height: 44px;
-  font-size: 0.95rem;
-  color: var(--clr-gold);
+  width: 42px;
+  height: 42px;
+  font-size: 0.9rem;
 }
 
 .container {
@@ -1634,11 +1676,12 @@ a.contact-card:hover .contact-card__value {
 }
 .footer-links li i {
   color: var(--clr-gold);
-  font-size: 0.95rem;
-  margin-top: 4px;
+  font-size: 0.85rem;
+  margin-top: 5px;
   width: 1.1em;
   text-align: center;
   flex-shrink: 0;
+  opacity: 0.85;
 }
 .footer-links a:hover { color: var(--clr-gold); }
 
@@ -2055,23 +2098,8 @@ a.contact-card:hover .contact-card__value {
   line-height: 1.6;
   color: var(--clr-cream);
 }
-.col-spotlight__check {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  width: 22px;
-  height: 22px;
-  margin-top: 2px;
-  border-radius: 50%;
-  background: rgba(196, 16, 16, 0.18);
-  border: 1px solid rgba(196, 16, 16, 0.35);
-  color: var(--clr-gold-soft);
-  font-size: 0.62rem;
-}
-.col-spotlight__check i {
-  display: block;
-  line-height: 1;
+.col-spotlight__list .list-check {
+  margin-top: 3px;
 }
 
 .col-gallery-section {
@@ -2161,6 +2189,9 @@ a.contact-card:hover .contact-card__value {
   font-size: 0.96rem;
   line-height: 1.55;
   color: var(--clr-cream);
+}
+.col-cta__list .list-check {
+  margin-top: 3px;
 }
 .col-cta__actions {
   display: flex;

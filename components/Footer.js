@@ -57,19 +57,19 @@ export default function Footer() {
             <h4>Contact Info</h4>
             <ul>
               <li>
-                <i className="fa-solid fa-location-dot" /> 2-A Beadon Road, Lahore
+                <i className="fa-regular fa-map" /> 2-A Beadon Road, Lahore
               </li>
               <li>
-                <i className="fa-solid fa-location-dot" /> Main Boulevard, DHA Lahore Cantt
+                <i className="fa-regular fa-map" /> Main Boulevard, DHA Lahore Cantt
               </li>
               <li>
-                <i className="fa-solid fa-location-dot" /> 13-C1, College Road, Lahore
+                <i className="fa-regular fa-map" /> 13-C1, College Road, Lahore
               </li>
               <li>
                 <i className="fa-solid fa-phone" /> <a href="tel:+924237356088">042-37356088</a>
               </li>
               <li>
-                <i className="fa-solid fa-envelope" />{' '}
+                <i className="fa-regular fa-envelope" />{' '}
                 <a href="mailto:info@aashiyanainterior.com">info@aashiyanainterior.com</a>
               </li>
             </ul>

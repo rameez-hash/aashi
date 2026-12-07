@@ -110,21 +110,15 @@ export default function HomePage() {
               </p>
               <ul className="about-highlights">
                 <li>
-                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
-                    <i className="fa-solid fa-check" />
-                  </span>
+                  <span className="list-check" aria-hidden="true" />
                   Designer chandeliers &amp; pendants
                 </li>
                 <li>
-                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
-                    <i className="fa-solid fa-check" />
-                  </span>
+                  <span className="list-check" aria-hidden="true" />
                   Expert lighting consultation
                 </li>
                 <li>
-                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
-                    <i className="fa-solid fa-check" />
-                  </span>
+                  <span className="list-check" aria-hidden="true" />
                   Premium quality assurance
                 </li>
               </ul>
@@ -246,21 +240,15 @@ export default function HomePage() {
               </p>
               <ul className="showroom-feature__list">
                 <li>
-                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
-                    <i className="fa-solid fa-check" />
-                  </span>
+                  <span className="list-check" aria-hidden="true" />
                   <span>Working displays in every branch</span>
                 </li>
                 <li>
-                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
-                    <i className="fa-solid fa-check" />
-                  </span>
+                  <span className="list-check" aria-hidden="true" />
                   <span>Help with size and ceiling height</span>
                 </li>
                 <li>
-                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
-                    <i className="fa-solid fa-check" />
-                  </span>
+                  <span className="list-check" aria-hidden="true" />
                   <span>Delivery arranged from the counter</span>
                 </li>
               </ul>
@@ -345,7 +333,7 @@ export default function HomePage() {
                 </a>
                 <a href="mailto:info@aashiyanainterior.com" className="contact-card">
                   <span className="ui-icon ui-icon--md contact-card__icon" aria-hidden="true">
-                    <i className="fa-solid fa-envelope" />
+                    <i className="fa-regular fa-envelope" />
                   </span>
                   <div>
                     <strong>Email</strong>
@@ -418,7 +406,7 @@ export default function HomePage() {
                   <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </button>
                 <p className="contact-form__note">
-                  <i className="fa-solid fa-shield-halved" aria-hidden="true" /> We typically reply within one business day.
+                  <span className="list-check" aria-hidden="true" /> We typically reply within one business day.
                 </p>
               </form>
             </div>

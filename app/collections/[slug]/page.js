@@ -65,9 +65,7 @@ export default async function CollectionPage({ params }) {
           <div className="col-points">
             {item.points.map(([title, desc]) => (
               <article className="col-point" key={title}>
-                <span className="ui-icon ui-icon--md col-point__icon" aria-hidden="true">
-                  <i className="fa-solid fa-check" />
-                </span>
+                <span className="list-check list-check--md col-point__icon" aria-hidden="true" />
                 <h3>{title}</h3>
                 <p>{desc}</p>
               </article>
@@ -104,9 +102,7 @@ export default async function CollectionPage({ params }) {
                   <ul className="col-spotlight__list">
                     {block.bullets.map((text) => (
                       <li key={text}>
-                        <span className="col-spotlight__check" aria-hidden="true">
-                          <i className="fa-solid fa-check" />
-                        </span>
+                        <span className="list-check" aria-hidden="true" />
                         <span>{text}</span>
                       </li>
                     ))}
@@ -148,21 +144,15 @@ export default async function CollectionPage({ params }) {
               </p>
               <ul className="col-cta__list">
                 <li>
-                  <span className="col-spotlight__check" aria-hidden="true">
-                    <i className="fa-solid fa-check" />
-                  </span>
+                  <span className="list-check" aria-hidden="true" />
                   <span>Compare finishes at Beadon Road, DHA, or College Road</span>
                 </li>
                 <li>
-                  <span className="col-spotlight__check" aria-hidden="true">
-                    <i className="fa-solid fa-check" />
-                  </span>
+                  <span className="list-check" aria-hidden="true" />
                   <span>Guidance on size, wiring, and dimming</span>
                 </li>
                 <li>
-                  <span className="col-spotlight__check" aria-hidden="true">
-                    <i className="fa-solid fa-check" />
-                  </span>
+                  <span className="list-check" aria-hidden="true" />
                   <span>Delivery arranged from the showroom counter</span>
                 </li>
               </ul>
@@ -177,7 +167,7 @@ export default async function CollectionPage({ params }) {
                 </a>
               </div>
               <Link href="/#showroom" className="col-cta__showroom">
-                <i className="fa-solid fa-map-location-dot" aria-hidden="true" />
+                <i className="fa-regular fa-map" aria-hidden="true" />
                 View showroom addresses
               </Link>
             </div>
