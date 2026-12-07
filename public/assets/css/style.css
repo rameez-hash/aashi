@@ -938,50 +938,6 @@ ul { list-style: none; }
   padding: 12px 18px;
 }
 
-/* ── Testimonials ─────────────────────────────────────── */
-.testimonials {
-  background: var(--clr-dark);
-  border-top: 1px solid rgba(196,16,16,0.08);
-}
-.testimonials-track {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-.testimonial-card {
-  background: var(--clr-dark-card);
-  border: 1px solid rgba(196,16,16,0.1);
-  border-radius: var(--radius);
-  padding: 40px 32px;
-  transition: all var(--transition);
-}
-.testimonial-card:hover {
-  border-color: rgba(196,16,16,0.25);
-  transform: translateY(-4px);
-}
-.testimonial-stars {
-  color: var(--clr-gold);
-  font-size: 0.9rem;
-  letter-spacing: 2px;
-  margin-bottom: 20px;
-}
-.testimonial-card p {
-  font-size: 0.95rem;
-  font-style: italic;
-  color: var(--clr-cream);
-  line-height: 1.8;
-  margin-bottom: 24px;
-}
-.testimonial-author strong {
-  display: block;
-  color: var(--clr-ivory);
-  font-size: 0.9rem;
-}
-.testimonial-author span {
-  font-size: 0.75rem;
-  color: var(--clr-taupe);
-}
-
 /* ── Contact ──────────────────────────────────────────── */
 .contact-cta {
   background: var(--clr-charcoal);
