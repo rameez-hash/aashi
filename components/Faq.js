@@ -13,41 +13,58 @@ export default function Faq() {
         <div className="section-header" data-animate="fade-up">
           <span className="section-label">Questions &amp; Answers</span>
           <h2 className="section-title">
-            Everything You Need
-            <br />
-            to <em>Know</em>
+            Help Before You <em>Visit</em>
           </h2>
-          <p className="section-lead">
-            From your first showroom visit to delivery and after-sales support — clear answers about how Aashiyana
-            Lights works with homeowners, designers, and commercial clients across Pakistan.
-          </p>
         </div>
 
-        <div className="faq-highlights" data-animate="fade-up">
-          <article className="faq-highlight">
-            <span className="faq-highlight__icon" aria-hidden="true">
-              <i className="fa-solid fa-store" />
-            </span>
-            <h3>Three Lahore showrooms</h3>
-            <p>Beadon Road, DHA, and College Road — walk in and compare fixtures in real room settings.</p>
-          </article>
-          <article className="faq-highlight">
-            <span className="faq-highlight__icon" aria-hidden="true">
-              <i className="fa-solid fa-lightbulb" />
-            </span>
-            <h3>Design-led guidance</h3>
-            <p>Consultation for homes, retail, hospitality, and offices — scale, tone, and placement explained clearly.</p>
-          </article>
-          <article className="faq-highlight">
-            <span className="faq-highlight__icon" aria-hidden="true">
-              <i className="fa-solid fa-truck" />
-            </span>
-            <h3>Lahore &amp; nationwide</h3>
-            <p>Local service every day; courier and project dispatch arranged for other cities when you order.</p>
-          </article>
-        </div>
+        <div className="faq-split" data-animate="fade-up">
+          <aside className="faq-aside">
+            <div className="faq-aside__media">
+              <img
+                src="/assets/images/about-showroom.jpg"
+                alt="Chandeliers and pendants on display at Aashiyana Lights"
+                loading="lazy"
+              />
+            </div>
+            <div className="faq-aside__body">
+              <h3>Visit a showroom — or ask here first</h3>
+              <p>
+                Not sure about size, wiring, or delivery? Read the questions on the right, or message us with a photo of
+                your room. We answer in plain language — no lighting jargon.
+              </p>
+              <ul className="faq-aside__points">
+                <li>
+                  <span className="ui-icon ui-icon--sm" aria-hidden="true">
+                    <i className="fa-solid fa-store" />
+                  </span>
+                  <span>Beadon Road · DHA · College Road</span>
+                </li>
+                <li>
+                  <span className="ui-icon ui-icon--sm" aria-hidden="true">
+                    <i className="fa-solid fa-phone" />
+                  </span>
+                  <a href="tel:+924237356088">042-37356088</a>
+                </li>
+                <li>
+                  <span className="ui-icon ui-icon--sm" aria-hidden="true">
+                    <i className="fa-regular fa-clock" />
+                  </span>
+                  <span>Mon – Sat, 9:00 AM – 8:00 PM</span>
+                </li>
+              </ul>
+              <div className="faq-aside__actions">
+                <a href="#contact" className="btn btn-primary btn-sm">
+                  <i className="fa-solid fa-envelope" aria-hidden="true" />
+                  Contact form
+                </a>
+                <a href="#showroom" className="btn btn-outline btn-sm">
+                  <i className="fa-solid fa-map-location-dot" aria-hidden="true" />
+                  Showrooms
+                </a>
+              </div>
+            </div>
+          </aside>
 
-        <div className="faq-list-wrap" data-animate="fade-up">
           <div className="faq-list">
             {faqItems.map((item, index) => {
               const isOpen = openIndex === index;
@@ -65,7 +82,12 @@ export default function Faq() {
                       aria-controls={panelId}
                       onClick={() => setOpenIndex(isOpen ? -1 : index)}
                     >
-                      <span>{item.q}</span>
+                      <span className="faq-item__trigger-text">
+                        <span className="ui-icon ui-icon--xs" aria-hidden="true">
+                          <i className="fa-solid fa-circle-question" />
+                        </span>
+                        {item.q}
+                      </span>
                       <i className="fa-solid fa-chevron-down" aria-hidden="true" />
                     </button>
                   </h3>
@@ -81,21 +103,6 @@ export default function Faq() {
                 </article>
               );
             })}
-          </div>
-        </div>
-
-        <div className="faq-footer" data-animate="fade-up">
-          <p>
-            Still have a question about a specific collection or project? Our team is happy to help — reach out by phone,
-            email, or the form below.
-          </p>
-          <div className="faq-footer__actions">
-            <a href="#contact" className="btn btn-primary">
-              Contact Us
-            </a>
-            <a href="#showroom" className="btn btn-outline">
-              View Showrooms
-            </a>
           </div>
         </div>
       </div>

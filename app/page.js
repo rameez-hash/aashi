@@ -110,17 +110,28 @@ export default function HomePage() {
               </p>
               <ul className="about-highlights">
                 <li>
-                  <i className="fa-solid fa-check" /> Designer chandeliers &amp; pendants
+                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
+                    <i className="fa-solid fa-check" />
+                  </span>
+                  Designer chandeliers &amp; pendants
                 </li>
                 <li>
-                  <i className="fa-solid fa-check" /> Expert lighting consultation
+                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
+                    <i className="fa-solid fa-check" />
+                  </span>
+                  Expert lighting consultation
                 </li>
                 <li>
-                  <i className="fa-solid fa-check" /> Premium quality assurance
+                  <span className="ui-icon ui-icon--xs" aria-hidden="true">
+                    <i className="fa-solid fa-check" />
+                  </span>
+                  Premium quality assurance
                 </li>
               </ul>
               <div className="about-promise">
-                <i className="fa-solid fa-quote-left" />
+                <span className="ui-icon ui-icon--sm about-promise__icon" aria-hidden="true">
+                  <i className="fa-solid fa-quote-left" />
+                </span>
                 <p>
                   Every fixture is chosen to feel timeless — warm in the evening, elegant by day, and perfectly balanced
                   for your space.
@@ -235,15 +246,21 @@ export default function HomePage() {
               </p>
               <ul className="showroom-feature__list">
                 <li>
-                  <i className="fa-solid fa-lightbulb" aria-hidden="true" />
+                  <span className="ui-icon ui-icon--sm" aria-hidden="true">
+                    <i className="fa-solid fa-lightbulb" />
+                  </span>
                   <span>Working displays in every branch</span>
                 </li>
                 <li>
-                  <i className="fa-solid fa-ruler-combined" aria-hidden="true" />
+                  <span className="ui-icon ui-icon--sm" aria-hidden="true">
+                    <i className="fa-solid fa-ruler-combined" />
+                  </span>
                   <span>Help with size and ceiling height</span>
                 </li>
                 <li>
-                  <i className="fa-solid fa-truck" aria-hidden="true" />
+                  <span className="ui-icon ui-icon--sm" aria-hidden="true">
+                    <i className="fa-solid fa-truck" />
+                  </span>
                   <span>Delivery arranged from the counter</span>
                 </li>
               </ul>
@@ -273,14 +290,14 @@ export default function HomePage() {
                   <h3>{loc.name}</h3>
                   <ul className="showroom-location__meta">
                     <li>
-                      <span className="showroom-location__icon" aria-hidden="true">
+                      <span className="ui-icon ui-icon--sm" aria-hidden="true">
                         <i className="fa-solid fa-location-dot" />
                       </span>
                       <span>{loc.address}</span>
                     </li>
                     {loc.phones.map((phone) => (
                       <li key={phone.label}>
-                        <span className="showroom-location__icon" aria-hidden="true">
+                        <span className="ui-icon ui-icon--sm" aria-hidden="true">
                           <i className="fa-solid fa-phone" />
                         </span>
                         <a href={phone.href}>{phone.label}</a>
@@ -322,7 +339,7 @@ export default function HomePage() {
               </p>
               <div className="contact-details">
                 <a href="tel:+924237356088" className="contact-card">
-                  <span className="contact-card__icon" aria-hidden="true">
+                  <span className="ui-icon ui-icon--md contact-card__icon" aria-hidden="true">
                     <i className="fa-solid fa-phone" />
                   </span>
                   <div>
@@ -331,7 +348,7 @@ export default function HomePage() {
                   </div>
                 </a>
                 <a href="mailto:info@aashiyanainterior.com" className="contact-card">
-                  <span className="contact-card__icon" aria-hidden="true">
+                  <span className="ui-icon ui-icon--md contact-card__icon" aria-hidden="true">
                     <i className="fa-solid fa-envelope" />
                   </span>
                   <div>
@@ -340,7 +357,7 @@ export default function HomePage() {
                   </div>
                 </a>
                 <div className="contact-card contact-card--static">
-                  <span className="contact-card__icon" aria-hidden="true">
+                  <span className="ui-icon ui-icon--md contact-card__icon" aria-hidden="true">
                     <i className="fa-regular fa-clock" />
                   </span>
                   <div>
