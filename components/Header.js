@@ -1,9 +1,33 @@
 'use client';
 
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { useEffect, useRef, useState } from 'react';
 import { collections } from '@/lib/collections';
 
 export default function Header({ solid = false }) {
+  const pathname = usePathname();
+  const dropdownRef = useRef(null);
+  const [menuLocked, setMenuLocked] = useState(false);
+
+  useEffect(() => {
+    setMenuLocked(false);
+    document.getElementById('navLinks')?.classList.remove('open');
+    document.getElementById('hamburger')?.classList.remove('active');
+    document.body.style.overflow = '';
+    if (document.activeElement instanceof HTMLElement) {
+      document.activeElement.blur();
+    }
+  }, [pathname]);
+
+  const lockDropdown = () => {
+    setMenuLocked(true);
+    dropdownRef.current?.classList.remove('open');
+    if (document.activeElement instanceof HTMLElement) {
+      document.activeElement.blur();
+    }
+  };
+
   return (
     <header id="main-header" className={solid ? 'scrolled' : undefined}>
       <nav className="nav-container">
@@ -22,14 +46,22 @@ export default function Header({ solid = false }) {
               About
             </Link>
           </li>
-          <li className="nav-item has-dropdown">
+          <li
+            ref={dropdownRef}
+            className={`nav-item has-dropdown${menuLocked ? ' is-closed' : ''}`}
+            onMouseLeave={() => setMenuLocked(false)}
+          >
             <Link href="/#categories" className="nav-link">
               Product <i className="fa-solid fa-chevron-down nav-caret" />
             </Link>
             <ul className="dropdown-menu">
               {collections.map((c) => (
                 <li key={c.slug}>
-                  <Link href={`/collections/${c.slug}`} className="dropdown-link">
+                  <Link
+                    href={`/collections/${c.slug}`}
+                    className="dropdown-link"
+                    onClick={lockDropdown}
+                  >
                     {c.title}
                   </Link>
                 </li>
