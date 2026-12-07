@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Faq from '@/components/Faq';
 import InterestSelect from '@/components/InterestSelect';
 import { collections } from '@/lib/collections';
+import { showrooms } from '@/lib/showrooms';
 
 const marqueeItems = [
   'Chandeliers',
@@ -217,128 +218,52 @@ export default function HomePage() {
           <div className="showroom-header" data-animate="fade-up">
             <span className="section-label section-label--center">Visit Us</span>
             <h2 className="section-title section-title--center">
-              Our Flagship <em>Showrooms</em>
+              Lahore <em>Showrooms</em>
             </h2>
             <p className="section-lead">
-              Three Lahore locations — walk in, compare finishes under real light, and get guidance from our team.
+              Come with room measurements or photos on your phone — our staff will help you pick size, finish, and
+              brightness on the spot.
             </p>
           </div>
           <div className="showroom-grid">
-            <article className="showroom-card" data-animate="fade-up">
-              <div className="showroom-card__top">
-                <span className="showroom-card__num">01</span>
-                <span className="showroom-card__tag">
-                  <i className="fa-solid fa-store" /> Flagship
-                </span>
-              </div>
-              <h3>Beadon Road</h3>
-              <ul className="showroom-meta">
-                <li>
-                  <i className="fa-solid fa-location-dot" />
-                  <span>2-A Beadon Road, Lahore</span>
-                </li>
-                <li>
-                  <i className="fa-solid fa-phone" />
-                  <span>
-                    <a href="tel:+924237356088">042-37356088</a>, <a href="tel:+924237210999">042-37210999</a>,{' '}
-                    <a href="tel:+924237113524">0423-7113524</a>
-                  </span>
-                </li>
-                <li>
-                  <i className="fa-regular fa-clock" />
-                  <span>
-                    Mon – Sat: 9:00 AM – 8:00 PM
-                    <br />
-                    Sunday: Closed
-                  </span>
-                </li>
-              </ul>
-              <a
-                href="https://www.google.com/maps/search/?api=1&query=Aashiyana+Lights+2-A+Beadon+Road+Lahore"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-sm"
+            {showrooms.map((loc, i) => (
+              <article
+                className="showroom-location"
+                key={loc.slug}
+                data-animate="fade-up"
+                data-delay={String(i * 120)}
               >
-                Get Directions <i className="fa-solid fa-arrow-right" />
-              </a>
-            </article>
-
-            <article className="showroom-card" data-animate="fade-up" data-delay="150">
-              <div className="showroom-card__top">
-                <span className="showroom-card__num">02</span>
-                <span className="showroom-card__tag">
-                  <i className="fa-solid fa-store" /> Showroom
-                </span>
-              </div>
-              <h3>DHA Lahore Cantt</h3>
-              <ul className="showroom-meta">
-                <li>
-                  <i className="fa-solid fa-location-dot" />
-                  <span>Main Boulevard, DHA Lahore Cantt</span>
-                </li>
-                <li>
-                  <i className="fa-solid fa-phone" />
-                  <span>
-                    <a href="tel:+924236666650">042-36666650</a> – <a href="tel:+924236666651">51</a>
-                  </span>
-                </li>
-                <li>
-                  <i className="fa-regular fa-clock" />
-                  <span>
-                    Mon – Sat: 9:00 AM – 8:00 PM
-                    <br />
-                    Sunday: Closed
-                  </span>
-                </li>
-              </ul>
-              <a
-                href="https://www.google.com/maps/search/?api=1&query=Aashiyana+Lights+Main+Boulevard+DHA+Lahore+Cantt"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-sm"
-              >
-                Get Directions <i className="fa-solid fa-arrow-right" />
-              </a>
-            </article>
-
-            <article className="showroom-card" data-animate="fade-up" data-delay="300">
-              <div className="showroom-card__top">
-                <span className="showroom-card__num">03</span>
-                <span className="showroom-card__tag">
-                  <i className="fa-solid fa-store" /> Showroom
-                </span>
-              </div>
-              <h3>College Road</h3>
-              <ul className="showroom-meta">
-                <li>
-                  <i className="fa-solid fa-location-dot" />
-                  <span>13-C1, College Road, Lahore</span>
-                </li>
-                <li>
-                  <i className="fa-solid fa-phone" />
-                  <span>
-                    <a href="tel:+924235242002">042-35242002</a>
-                  </span>
-                </li>
-                <li>
-                  <i className="fa-regular fa-clock" />
-                  <span>
-                    Mon – Sat: 9:00 AM – 8:00 PM
-                    <br />
-                    Sunday: Closed
-                  </span>
-                </li>
-              </ul>
-              <a
-                href="https://www.google.com/maps/search/?api=1&query=Aashiyana+Lights+13-C1+College+Road+Lahore"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-sm"
-              >
-                Get Directions <i className="fa-solid fa-arrow-right" />
-              </a>
-            </article>
+                <div className="showroom-location__media">
+                  <img src={loc.image} alt={`${loc.name} showroom`} loading="lazy" />
+                </div>
+                <div className="showroom-location__body">
+                  <p className="showroom-location__area">{loc.area}</p>
+                  <h3>{loc.name}</h3>
+                  <p className="showroom-location__address">{loc.address}</p>
+                  <ul className="showroom-location__phones">
+                    {loc.phones.map((phone) => (
+                      <li key={phone.label}>
+                        <a href={phone.href}>{phone.label}</a>
+                      </li>
+                    ))}
+                  </ul>
+                  <a
+                    href={loc.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="showroom-location__map"
+                  >
+                    Open in Google Maps
+                    <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true" />
+                  </a>
+                </div>
+              </article>
+            ))}
           </div>
+          <p className="showroom-shared-hours" data-animate="fade-up">
+            <i className="fa-regular fa-clock" aria-hidden="true" />
+            Open Monday to Saturday, 9:00 AM – 8:00 PM. Closed on Sunday.
+          </p>
         </div>
       </section>
 
