@@ -3,6 +3,8 @@
 import { useId, useState } from 'react';
 import { faqItems } from '@/lib/faq';
 
+const faqs = faqItems.slice(0, 7);
+
 export default function Faq() {
   const baseId = useId();
   const [openIndex, setOpenIndex] = useState(0);
@@ -10,90 +12,70 @@ export default function Faq() {
   return (
     <section id="faq" className="section faq-section">
       <div className="container">
-        <div className="section-header" data-animate="fade-up">
-          <span className="section-label">Questions &amp; Answers</span>
-          <h2 className="section-title">
-            Help Before You <em>Visit</em>
-          </h2>
-        </div>
-
-        <div className="faq-split" data-animate="fade-up">
-          <aside className="faq-aside">
-            <div className="faq-aside__media">
+        <div className="faq-layout" data-animate="fade-up">
+          <aside className="faq-visual">
+            <div className="faq-visual__img">
               <img
-                src="/assets/images/about-showroom.jpg"
-                alt="Chandeliers and pendants on display at Aashiyana Lights"
+                src="/assets/images/showroom-interior.jpg"
+                alt="Lighting fixtures displayed in Aashiyana showroom"
                 loading="lazy"
               />
             </div>
-            <div className="faq-aside__body">
-              <h3>Visit a showroom — or ask here first</h3>
+            <div className="faq-visual__panel">
+              <span className="section-label">Need a quick answer?</span>
+              <h2 className="section-title">
+                Common <em>questions</em>
+              </h2>
               <p>
-                Not sure about size, wiring, or delivery? Read the questions on the right, or message us with a photo of
-                your room. We answer in plain language — no lighting jargon.
+                Size, delivery, installation, and showroom visits — answered clearly. Prefer talking to someone? Call
+                or visit any Lahore branch.
               </p>
-              <ul className="faq-aside__points">
+              <ul className="faq-visual__facts">
                 <li>
-                  <span className="ui-icon ui-icon--sm" aria-hidden="true">
-                    <i className="fa-solid fa-store" />
-                  </span>
-                  <span>Beadon Road · DHA · College Road</span>
+                  <i className="fa-solid fa-check" aria-hidden="true" />
+                  Three showrooms open Mon–Sat
                 </li>
                 <li>
-                  <span className="ui-icon ui-icon--sm" aria-hidden="true">
-                    <i className="fa-solid fa-phone" />
-                  </span>
-                  <a href="tel:+924237356088">042-37356088</a>
+                  <i className="fa-solid fa-check" aria-hidden="true" />
+                  Free in-store lighting advice
                 </li>
                 <li>
-                  <span className="ui-icon ui-icon--sm" aria-hidden="true">
-                    <i className="fa-regular fa-clock" />
-                  </span>
-                  <span>Mon – Sat, 9:00 AM – 8:00 PM</span>
+                  <i className="fa-solid fa-check" aria-hidden="true" />
+                  Delivery arranged from the counter
                 </li>
               </ul>
-              <div className="faq-aside__actions">
-                <a href="#contact" className="btn btn-primary btn-sm">
-                  <i className="fa-solid fa-envelope" aria-hidden="true" />
-                  Contact form
-                </a>
-                <a href="#showroom" className="btn btn-outline btn-sm">
-                  <i className="fa-solid fa-map-location-dot" aria-hidden="true" />
-                  Showrooms
-                </a>
-              </div>
+              <a href="tel:+924237356088" className="faq-visual__call">
+                <i className="fa-solid fa-phone" aria-hidden="true" />
+                042-37356088
+              </a>
             </div>
           </aside>
 
-          <div className="faq-list">
-            {faqItems.map((item, index) => {
+          <div className="faq-accordion">
+            {faqs.map((item, index) => {
               const isOpen = openIndex === index;
               const panelId = `${baseId}-panel-${index}`;
               const buttonId = `${baseId}-btn-${index}`;
 
               return (
-                <article className={`faq-item${isOpen ? ' is-open' : ''}`} key={item.q}>
-                  <h3 className="faq-item__question">
+                <article className={`faq-row${isOpen ? ' is-open' : ''}`} key={item.q}>
+                  <h3>
                     <button
                       type="button"
                       id={buttonId}
-                      className="faq-item__trigger"
+                      className="faq-row__btn"
                       aria-expanded={isOpen}
                       aria-controls={panelId}
                       onClick={() => setOpenIndex(isOpen ? -1 : index)}
                     >
-                      <span className="faq-item__trigger-text">
-                        <span className="ui-icon ui-icon--xs" aria-hidden="true">
-                          <i className="fa-solid fa-circle-question" />
-                        </span>
-                        {item.q}
-                      </span>
-                      <i className="fa-solid fa-chevron-down" aria-hidden="true" />
+                      <span className="faq-row__num">{String(index + 1).padStart(2, '0')}</span>
+                      <span className="faq-row__q">{item.q}</span>
+                      <i className="fa-solid fa-plus" aria-hidden="true" />
                     </button>
                   </h3>
                   <div
                     id={panelId}
-                    className="faq-item__panel"
+                    className="faq-row__a"
                     role="region"
                     aria-labelledby={buttonId}
                     hidden={!isOpen}
@@ -103,6 +85,10 @@ export default function Faq() {
                 </article>
               );
             })}
+            <a href="#contact" className="faq-more">
+              Still stuck? Send a message
+              <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </div>
