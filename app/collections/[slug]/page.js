@@ -30,11 +30,15 @@ export default async function CollectionPage({ params }) {
         <div className="col-hero__shade" />
         <div className="container col-hero__content">
           <Link href="/#categories" className="col-back">
-            <i className="fa-solid fa-arrow-left" aria-hidden="true" /> All Collections
+            <i className="fa-solid fa-arrow-left" aria-hidden="true" />
+            All Collections
           </Link>
-          <span className="col-hero__badge">
-            <i className="fa-solid fa-layer-group" aria-hidden="true" /> {item.count}
-          </span>
+          <div className="col-hero__meta">
+            <span className="col-hero__badge">
+              <i className="fa-solid fa-layer-group" aria-hidden="true" />
+              {item.count}
+            </span>
+          </div>
           <span className="section-label">{item.label}</span>
           <h1>{item.title}</h1>
           <p>{item.intro}</p>
