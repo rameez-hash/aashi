@@ -5,9 +5,28 @@ import { useEffect } from 'react';
 export default function SiteEffects() {
   useEffect(() => {
     const preloader = document.getElementById('preloader');
-    const hide = () => preloader?.classList.add('hidden');
-    const t1 = setTimeout(hide, 600);
-    const t2 = setTimeout(hide, 3000);
+    let preloaderDone = false;
+    const hidePreloader = () => {
+      if (preloaderDone) return;
+      preloaderDone = true;
+      preloader?.classList.add('hidden');
+    };
+    const preloaderStart = Date.now();
+    const minPreloaderMs = 550;
+    const maxPreloaderMs = 4000;
+
+    const hideAfterReady = () => {
+      const elapsed = Date.now() - preloaderStart;
+      const wait = Math.max(0, minPreloaderMs - elapsed);
+      setTimeout(hidePreloader, wait);
+    };
+
+    const maxPreloaderTimer = setTimeout(hidePreloader, maxPreloaderMs);
+    if (document.fonts?.ready) {
+      document.fonts.ready.then(hideAfterReady).catch(hideAfterReady);
+    } else {
+      hideAfterReady();
+    }
 
     const header = document.getElementById('main-header');
     const backToTop = document.getElementById('backToTop');
@@ -87,8 +106,7 @@ export default function SiteEffects() {
     form?.addEventListener('submit', onSubmit);
 
     return () => {
-      clearTimeout(t1);
-      clearTimeout(t2);
+      clearTimeout(maxPreloaderTimer);
       window.removeEventListener('scroll', onScroll);
       hamburger?.removeEventListener('click', toggleMenu);
       form?.removeEventListener('submit', onSubmit);
