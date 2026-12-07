@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Faq from '@/components/Faq';
 import { collections } from '@/lib/collections';
 
 const marqueeItems = [
@@ -212,13 +213,14 @@ export default function HomePage() {
 
       <section id="showroom" className="section showroom">
         <div className="container">
-          <div className="section-header" data-animate="fade-up">
-            <span className="section-label">Visit Us</span>
-            <h2 className="section-title">
-              Our Flagship
-              <br />
-              <em>Showrooms</em>
+          <div className="showroom-header" data-animate="fade-up">
+            <span className="section-label section-label--center">Visit Us</span>
+            <h2 className="section-title section-title--center">
+              Our Flagship <em>Showrooms</em>
             </h2>
+            <p className="showroom-intro">
+              Three Lahore locations — walk in, compare finishes under real light, and get guidance from our team.
+            </p>
           </div>
           <div className="showroom-grid">
             <article className="showroom-card" data-animate="fade-up">
@@ -339,51 +341,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section testimonials">
-        <div className="container">
-          <div className="section-header" data-animate="fade-up">
-            <span className="section-label">Client Love</span>
-            <h2 className="section-title">
-              What Our Clients <em>Say</em>
-            </h2>
-          </div>
-          <div className="testimonials-track">
-            <div className="testimonial-card">
-              <div className="testimonial-stars">★★★★★</div>
-              <p>
-                &quot;Aashiyana transformed our entire villa with their breathtaking chandelier collection. The quality
-                and craftsmanship is unmatched.&quot;
-              </p>
-              <div className="testimonial-author">
-                <strong>Ahmed R.</strong>
-                <span>DHA Phase 6, Lahore</span>
-              </div>
-            </div>
-            <div className="testimonial-card">
-              <div className="testimonial-stars">★★★★★</div>
-              <p>
-                &quot;From consultation to installation, the entire experience was flawless. Our restaurant lighting has
-                become a talking point among our guests.&quot;
-              </p>
-              <div className="testimonial-author">
-                <strong>Sara K.</strong>
-                <span>Gulberg, Lahore</span>
-              </div>
-            </div>
-            <div className="testimonial-card">
-              <div className="testimonial-stars">★★★★★</div>
-              <p>
-                &quot;We furnished our entire home with garden lights and interior pendants from Aashiyana. 30 years of
-                trust — there is no better option.&quot;
-              </p>
-              <div className="testimonial-author">
-                <strong>Usman T.</strong>
-                <span>Bahria Town, Lahore</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <Faq />
 
       <section id="contact" className="section contact-cta">
         <div className="contact-cta__glow" aria-hidden="true" />

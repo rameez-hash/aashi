@@ -835,6 +835,32 @@ ul { list-style: none; }
   }
 }
 
+/* ── Showroom Section ─────────────────────────────────── */
+.showroom {
+  background: linear-gradient(180deg, #1a1212 0%, #151010 100%);
+  border-top: 1px solid rgba(196, 16, 16, 0.08);
+}
+.showroom-header {
+  text-align: center;
+  margin-bottom: 52px;
+}
+.section-label--center {
+  padding-left: 0;
+}
+.section-label--center::before {
+  display: none;
+}
+.section-title--center {
+  margin-bottom: 14px;
+}
+.showroom-intro {
+  max-width: 540px;
+  margin: 0 auto;
+  font-size: 1.02rem;
+  line-height: 1.85;
+  color: var(--clr-taupe);
+}
+
 /* ── Showroom Cards ───────────────────────────────────── */
 .showroom-grid {
   display: grid;
@@ -938,48 +964,94 @@ ul { list-style: none; }
   padding: 12px 18px;
 }
 
-/* ── Testimonials ─────────────────────────────────────── */
-.testimonials {
+/* ── FAQ ──────────────────────────────────────────────── */
+.faq-section {
   background: var(--clr-dark);
-  border-top: 1px solid rgba(196,16,16,0.08);
+  border-top: 1px solid rgba(196, 16, 16, 0.08);
 }
-.testimonials-track {
+.faq-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 56px;
+  align-items: start;
 }
-.testimonial-card {
-  background: var(--clr-dark-card);
-  border: 1px solid rgba(196,16,16,0.1);
-  border-radius: var(--radius);
-  padding: 40px 32px;
-  transition: all var(--transition);
-}
-.testimonial-card:hover {
-  border-color: rgba(196,16,16,0.25);
-  transform: translateY(-4px);
-}
-.testimonial-stars {
-  color: var(--clr-gold);
-  font-size: 0.9rem;
-  letter-spacing: 2px;
-  margin-bottom: 20px;
-}
-.testimonial-card p {
-  font-size: 0.95rem;
-  font-style: italic;
-  color: var(--clr-cream);
-  line-height: 1.8;
-  margin-bottom: 24px;
-}
-.testimonial-author strong {
-  display: block;
-  color: var(--clr-ivory);
-  font-size: 0.9rem;
-}
-.testimonial-author span {
-  font-size: 0.75rem;
+.faq-intro p {
+  margin-top: 18px;
+  font-size: 1rem;
+  line-height: 1.85;
   color: var(--clr-taupe);
+  max-width: 360px;
+}
+.faq-intro p a {
+  color: var(--clr-gold-pale);
+  font-weight: 500;
+}
+.faq-intro p a:hover {
+  color: var(--clr-ivory);
+}
+.faq-intro__cta {
+  margin-top: 28px;
+}
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.faq-item {
+  background: linear-gradient(180deg, #241818 0%, #1f1515 100%);
+  border: 1px solid rgba(196, 16, 16, 0.16);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+.faq-item.is-open {
+  border-color: rgba(196, 16, 16, 0.38);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+.faq-item__question {
+  margin: 0;
+}
+.faq-item__trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--ff-body);
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--clr-ivory);
+  line-height: 1.45;
+}
+.faq-item__trigger i {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  color: var(--clr-gold);
+  transition: transform var(--transition-fast);
+}
+.faq-item.is-open .faq-item__trigger i {
+  transform: rotate(180deg);
+}
+.faq-item__trigger:hover {
+  color: var(--clr-cream);
+}
+.faq-item__panel {
+  padding: 0 22px 20px;
+}
+.faq-item__panel[hidden] {
+  display: none;
+}
+.faq-item__panel p {
+  font-size: 0.92rem;
+  line-height: 1.8;
+  color: var(--clr-taupe);
+  border-top: 1px solid rgba(196, 16, 16, 0.1);
+  padding-top: 16px;
 }
 
 /* ── Contact ──────────────────────────────────────────── */
@@ -1450,8 +1522,12 @@ a.contact-card:hover .contact-card__value {
   /* Showroom */
   .showroom-grid { grid-template-columns: 1fr; }
 
-  /* Testimonials */
-  .testimonials-track { grid-template-columns: 1fr; }
+  /* FAQ */
+  .faq-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .faq-intro p { max-width: none; }
 
   /* Contact */
   .contact-grid {

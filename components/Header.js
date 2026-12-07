@@ -42,6 +42,11 @@ export default function Header({ solid = false }) {
             </Link>
           </li>
           <li>
+            <Link href="/#faq" className="nav-link">
+              FAQ
+            </Link>
+          </li>
+          <li>
             <Link href="/#contact" className="nav-link">
               Contact
             </Link>
