@@ -219,7 +219,7 @@ export default function HomePage() {
             <h2 className="section-title section-title--center">
               Our Flagship <em>Showrooms</em>
             </h2>
-            <p className="showroom-intro">
+            <p className="section-lead">
               Three Lahore locations — walk in, compare finishes under real light, and get guidance from our team.
             </p>
           </div>
