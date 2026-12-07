@@ -1948,10 +1948,15 @@ a.contact-card:hover .contact-card__value {
 .col-points {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  gap: 28px;
+  align-items: stretch;
 }
 .col-point {
-  padding: 32px 22px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  padding: 28px 18px 8px;
   background: transparent;
   border: none;
   border-top: 2px solid rgba(196, 16, 16, 0.35);
@@ -1959,18 +1964,25 @@ a.contact-card:hover .contact-card__value {
   text-align: center;
 }
 .col-point__icon {
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 .col-point h3 {
   font-family: var(--ff-heading);
-  font-size: 1.28rem;
+  font-size: 1.25rem;
   color: var(--clr-ivory);
-  margin-bottom: 10px;
+  margin-bottom: 12px;
+  min-height: 2.4em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .col-point p {
-  font-size: 0.96rem;
-  line-height: 1.75;
+  font-size: 0.95rem;
+  line-height: 1.7;
   color: var(--clr-taupe);
+  max-width: 28ch;
+  margin: 0 auto;
+  flex: 1;
 }
 
 .col-spotlights {

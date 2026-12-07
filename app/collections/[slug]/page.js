@@ -63,10 +63,10 @@ export default async function CollectionPage({ params }) {
             <p className="section-lead">{item.body}</p>
           </div>
           <div className="col-points">
-            {item.points.map(([icon, title, desc]) => (
+            {item.points.map(([title, desc]) => (
               <article className="col-point" key={title}>
                 <span className="ui-icon ui-icon--md col-point__icon" aria-hidden="true">
-                  <i className={`fa-solid ${icon}`} />
+                  <i className="fa-solid fa-check" />
                 </span>
                 <h3>{title}</h3>
                 <p>{desc}</p>
