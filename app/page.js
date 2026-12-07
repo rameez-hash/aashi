@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Faq from '@/components/Faq';
+import InterestSelect from '@/components/InterestSelect';
 import { collections } from '@/lib/collections';
 
 const marqueeItems = [
@@ -422,22 +423,10 @@ export default function HomePage() {
                   <input type="email" id="email" name="email" placeholder="you@email.com" />
                 </div>
                 <div className="form-group">
-                  <label htmlFor="interest" className="form-label">
+                  <span className="form-label" id="interest-label">
                     Interest
-                  </label>
-                  <select id="interest" name="interest" defaultValue="">
-                    <option value="" disabled>
-                      What are you looking for?
-                    </option>
-                    <option value="chandeliers">Chandeliers</option>
-                    <option value="pendants">Pendant Lights</option>
-                    <option value="wall">Wall Sconces</option>
-                    <option value="outdoor">Outdoor / Garden</option>
-                    <option value="commercial">Commercial / LED</option>
-                    <option value="lamps">Table / Floor Lamps</option>
-                    <option value="consultation">Home Consultation</option>
-                    <option value="other">Other</option>
-                  </select>
+                  </span>
+                  <InterestSelect />
                 </div>
                 <div className="form-group">
                   <label htmlFor="message" className="form-label">
