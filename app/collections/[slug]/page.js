@@ -99,9 +99,11 @@ export default async function CollectionPage({ params }) {
                   <h3>{block.title}</h3>
                   <p>{block.text}</p>
                   <ul className="col-spotlight__list">
-                    {block.bullets.map(([icon, text]) => (
+                    {block.bullets.map((text) => (
                       <li key={text}>
-                        <i className={`fa-solid ${icon}`} aria-hidden="true" />
+                        <span className="col-spotlight__check" aria-hidden="true">
+                          <i className="fa-solid fa-check" />
+                        </span>
                         <span>{text}</span>
                       </li>
                     ))}
