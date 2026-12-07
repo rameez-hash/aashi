@@ -72,14 +72,14 @@ export default function SiteEffects() {
     const onSubmit = (e) => {
       e.preventDefault();
       const btn = form.querySelector('button[type="submit"]');
-      const originalText = btn.textContent;
-      btn.textContent = 'Sending...';
+      const originalHtml = btn.innerHTML;
+      btn.innerHTML = 'Sending...';
       btn.disabled = true;
       setTimeout(() => {
-        btn.textContent = '✓ Inquiry Sent!';
+        btn.innerHTML = '✓ Inquiry Sent!';
         setTimeout(() => {
           form.reset();
-          btn.textContent = originalText;
+          btn.innerHTML = originalHtml;
           btn.disabled = false;
         }, 3000);
       }, 1200);

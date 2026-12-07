@@ -386,6 +386,7 @@ export default function HomePage() {
       </section>
 
       <section id="contact" className="section contact-cta">
+        <div className="contact-cta__glow" aria-hidden="true" />
         <div className="container">
           <div className="contact-grid">
             <div className="contact-info" data-animate="fade-right">
@@ -395,46 +396,77 @@ export default function HomePage() {
                 <br />
                 Your <em>Space</em>
               </h2>
-              <p>
+              <p className="contact-lead">
                 Visit any of our three showrooms or reach out for a free consultation. Our lighting designers are ready
                 to help you create the perfect ambiance.
               </p>
               <div className="contact-details">
-                <div className="contact-item">
-                  <i className="fa-solid fa-phone" />
+                <a href="tel:+924237356088" className="contact-card">
+                  <span className="contact-card__icon" aria-hidden="true">
+                    <i className="fa-solid fa-phone" />
+                  </span>
                   <div>
                     <strong>Call Us</strong>
-                    <a href="tel:+924237356088">042-37356088</a>
+                    <span className="contact-card__value">042-37356088</span>
                   </div>
-                </div>
-                <div className="contact-item">
-                  <i className="fa-solid fa-envelope" />
+                </a>
+                <a href="mailto:info@aashiyanainterior.com" className="contact-card">
+                  <span className="contact-card__icon" aria-hidden="true">
+                    <i className="fa-solid fa-envelope" />
+                  </span>
                   <div>
                     <strong>Email</strong>
-                    <a href="mailto:info@aashiyanainterior.com">info@aashiyanainterior.com</a>
+                    <span className="contact-card__value">info@aashiyanainterior.com</span>
                   </div>
-                </div>
-                <div className="contact-item">
-                  <i className="fa-regular fa-clock" />
+                </a>
+                <div className="contact-card contact-card--static">
+                  <span className="contact-card__icon" aria-hidden="true">
+                    <i className="fa-regular fa-clock" />
+                  </span>
                   <div>
                     <strong>Hours</strong>
-                    <span>Mon – Sat: 9:00 AM – 8:00 PM</span>
+                    <span className="contact-card__value">Mon – Sat: 9:00 AM – 8:00 PM</span>
                   </div>
                 </div>
               </div>
+              <p className="contact-footnote">
+                Prefer to visit in person?{' '}
+                <a href="#showroom" className="contact-footnote__link">
+                  Find a showroom near you
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                </a>
+              </p>
             </div>
             <div className="contact-form-wrap" data-animate="fade-left">
               <form className="contact-form" id="contactForm">
-                <div className="form-group">
-                  <input type="text" id="name" name="name" placeholder="Your Name" required />
+                <div className="contact-form__head">
+                  <h3>Request a Consultation</h3>
+                  <p>Share a few details and we&apos;ll get back to you shortly.</p>
+                </div>
+                <div className="form-row">
+                  <div className="form-group">
+                    <label htmlFor="name" className="form-label">
+                      Your Name
+                    </label>
+                    <input type="text" id="name" name="name" placeholder="e.g. Ahmed Khan" required />
+                  </div>
+                  <div className="form-group">
+                    <label htmlFor="phone" className="form-label">
+                      Phone Number
+                    </label>
+                    <input type="tel" id="phone" name="phone" placeholder="03xx xxxxxxx" required />
+                  </div>
                 </div>
                 <div className="form-group">
-                  <input type="tel" id="phone" name="phone" placeholder="Phone Number" required />
+                  <label htmlFor="email" className="form-label">
+                    Email Address <span className="form-optional">(optional)</span>
+                  </label>
+                  <input type="email" id="email" name="email" placeholder="you@email.com" />
                 </div>
                 <div className="form-group">
-                  <input type="email" id="email" name="email" placeholder="Email Address" />
-                </div>
-                <div className="form-group">
+                  <label htmlFor="interest" className="form-label">
+                    Interest
+                  </label>
                   <select id="interest" name="interest" defaultValue="">
                     <option value="" disabled>
                       What are you looking for?
@@ -450,11 +482,23 @@ export default function HomePage() {
                   </select>
                 </div>
                 <div className="form-group">
-                  <textarea id="message" name="message" placeholder="Tell us about your project..." rows={4} />
+                  <label htmlFor="message" className="form-label">
+                    Your Project
+                  </label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Room size, style, timeline, or any questions..."
+                    rows={4}
+                  />
                 </div>
-                <button type="submit" className="btn btn-primary btn-full">
-                  Send Inquiry →
+                <button type="submit" className="btn btn-primary btn-full contact-form__submit">
+                  Send Inquiry
+                  <i className="fa-solid fa-arrow-right" aria-hidden="true" />
                 </button>
+                <p className="contact-form__note">
+                  <i className="fa-solid fa-shield-halved" aria-hidden="true" /> We typically reply within one business day.
+                </p>
               </form>
             </div>
           </div>
